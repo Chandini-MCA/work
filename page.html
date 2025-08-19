@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Login</title>
+        <style> 
+          *{
+               padding: 0;
+               margin: 0;
+          }
+          body{
+                height: 100vh;
+                width: 100vw;
+                background-color:plum;
+                display: grid;
+                place-content: center;
+          }
+          .login{
+                padding: 20px;
+                background-color: #fff;
+                border-radius: 10px;
+                box-shadow: 0 1px 2px #000;
+          }
+          .heading{
+                font-size: 35px;
+                display: flex;
+                align-items: center;
+                justify-content:center;
+                gap: .5rem;
+                margin-bottom: 15px;
+          }
+          button{
+                width: 250px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: .5rem;
+                border-radius: 20px;
+                font-size: 18px;
+                padding: 10px 0;
+                cursor: pointer;
+                background-color: #99f;
+                border: .1px solid;
+          }
+          .next-btn{
+                background-color: #000;
+                color: white;
+          }
+          .divider{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 80%;
+                margin: 0 auto;
+                margin: 10px;
+          }
+          .divider::before,
+          .divider::after{
+                content: '';
+                flex: 1;
+                border-bottom: 1px solid;
+          }
+          .divider span{
+                margin:0 5px;
+          }
+          .input-field{
+                padding: 8px 0;
+                width: 230px;
+                margin: 10px auto;
+                font-size: 20px;
+
+          }
+          .signup-link a{
+                text-decoration: none;
+          }
+          .signup-link a:hover{
+                text-decoration: underline;
+          }
+
+        </style>
+    </head>
+    <body>
+        <div class="Login">
+            <h1 class="heading">Sign in to <img src="./twitter icon.jpeg" height="33px" alt=""></h1>
+            <button class="sign-in">Sign in with<img src="./google icon.jpeg" height="35px" alt=" "></button><br>
+            <button class="sign-in">Sign in with<img src="./apple icon.jpeg" height="35px" alt=" "></button><br>
+            <div class="divider">
+                <span>Or</span>
+            </div>
+            <input type="text" class="input-field" placeholder="Phone or Email"><br>
+            <button class="next-btn">Next</button><br>
+            <button class="forget">Forget Password?</button><br>
+             
+            <p class="signup-link">Don't have an Account?<a href="#">Sign up</a></p>
+
+        </div>
+    </body>
+</html>
